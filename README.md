@@ -1,4 +1,4 @@
-# 🖼️ Background Remover usin AI
+# 🖼️ Background Remover using AI
 
 An AI powered web application that removes image backgrounds automatically using Stability AI.
 
