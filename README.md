@@ -20,7 +20,7 @@ Authentication: Clerk
 3. Spring Boot backend sends the image to Stability AI  
 4. Background removed image is returned for viewing and download  
 
-## 📦 Setup (High-Level)
+## 📦 Setup Instructions
 1. Clone the frontend and backend repositories  
 2. Add required environment variables for Clerk and Stability AI  
 3. Start the Spring Boot backend  
