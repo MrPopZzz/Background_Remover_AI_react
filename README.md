@@ -1,16 +1,29 @@
-# React + Vite
+# 🖼️ Background Remover usin AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An AI powered web application that removes image backgrounds automatically using Stability AI.
 
-Currently, two official plugins are available:
+## 🚀 Features
+- AI based background removal using Stability AI
+- Secure authentication with Clerk
+- Image upload and processing via Spring Boot REST APIs
+- Modern and responsive UI with React (Vite) and Tailwind CSS
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠 Tech Stack
+Frontend: React (Vite), Tailwind CSS  
+Backend: Java, Spring Boot, REST APIs  
+AI Service: Stability AI  
+Authentication: Clerk  
 
-## React Compiler
+## ⚙️ How It Works
+1. Users sign in securely using Clerk  
+2. Images are uploaded from the frontend  
+3. Spring Boot backend sends the image to Stability AI  
+4. Background removed image is returned for viewing and download  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📦 Setup (High-Level)
+1. Clone the frontend and backend repositories  
+2. Add required environment variables for Clerk and Stability AI  
+3. Start the Spring Boot backend  
+4. Run the frontend using Vite  
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
